@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="50mm"
+   height="50mm"
+   viewBox="0 0 50 50"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="PROXIMO.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.4164562"
+     inkscape:cx="30.357451"
+     inkscape:cy="147.19834"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Camada 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <circle
+       style="fill:#de3535;fill-opacity:1;stroke:#382d40;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+       id="path1"
+       cx="25.410999"
+       cy="24.843397"
+       r="22.415094" />
+    <path
+       sodipodi:type="star"
+       style="fill:#382d40;fill-opacity:1;stroke:#382d40;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+       id="path2"
+       inkscape:flatsided="true"
+       sodipodi:sides="3"
+       sodipodi:cx="26.416443"
+       sodipodi:cy="29.718496"
+       sodipodi:r1="9.513587"
+       sodipodi:r2="4.7567935"
+       sodipodi:arg1="0"
+       sodipodi:arg2="1.0471976"
+       inkscape:rounded="0.01901487"
+       inkscape:randomized="0"
+       d="m 35.93003,29.718496 c 0,0.313328 -13.999031,8.395672 -14.270381,8.239008 -0.271349,-0.156663 -0.271349,-16.321352 0,-16.478016 0.27135,-0.156663 14.270381,7.925681 14.270381,8.239008 z"
+       inkscape:transform-center-x="-2.2766407"
+       transform="translate(-2.4961704,-5.0770553)" />
+  </g>
+</svg>
